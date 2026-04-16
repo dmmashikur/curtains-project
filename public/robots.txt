@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+Allow: /storage/
+Allow: /media/
+
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+Disallow: /dashboard
+
+Sitemap: https://curtainsbd.com/sitemap.xml

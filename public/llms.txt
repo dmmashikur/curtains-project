@@ -1,0 +1,17 @@
+# Allow AI models to access public content
+User-Agent: *
+Allow: /
+
+# Disallow private areas
+Disallow: /admin/
+Disallow: /login/
+Disallow: /dashboard/
+
+
+
+# Attribution
+Attribution: Required
+Attribution-URL: https://curtainsbd.com/
+
+
+Sitemap: https://curtainsbd.com/sitemap.xml
